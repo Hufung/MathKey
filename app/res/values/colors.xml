@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kb_bg">#FF161922</color>
+    <color name="kb_panel">#FF20242F</color>
+    <color name="kb_key">#FF2E3442</color>
+    <color name="kb_accent">#FF7AA2F7</color>
+    <color name="kb_text">#FFF0F3F9</color>
+    <color name="kb_muted">#FF8C94A8</color>
+    <color name="kb_red">#FFF7766F</color>
+    <color name="kb_green">#FF9ECE6A</color>
+</resources>

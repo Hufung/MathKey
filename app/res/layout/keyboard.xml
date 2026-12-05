@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/kb_bg"
+    android:padding="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/kb_status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="MathKey"
+            android:textColor="@color/kb_muted"
+            android:textSize="12sp"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btn_layout"
+            android:layout_width="82dp"
+            android:layout_height="28dp"
+            android:text="MATH"
+            android:textSize="12sp"
+            android:background="@color/kb_key"
+            android:textColor="@color/kb_accent" />
+
+        <Button
+            android:id="@+id/btn_mic"
+            android:layout_width="72dp"
+            android:layout_height="28dp"
+            android:text="MIC"
+            android:textSize="12sp"
+            android:background="@color/kb_key"
+            android:textColor="@color/kb_text" />
+
+        <Button
+            android:id="@+id/btn_grammar"
+            android:layout_width="86dp"
+            android:layout_height="28dp"
+            android:text="FIX"
+            android:textSize="12sp"
+            android:background="@color/kb_key"
+            android:textColor="@color/kb_green" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/kb_suggestions"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <GridLayout
+        android:id="@+id/kb_grid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:rowCount="6"
+        android:columnCount="10"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="false" />
+
+    <LinearLayout
+        android:id="@+id/kb_grammar_bar"
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/kb_grammar_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/kb_green"
+            android:textSize="11sp"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btn_apply"
+            android:layout_width="80dp"
+            android:layout_height="28dp"
+            android:text="APPLY"
+            android:textSize="12sp"
+            android:background="@color/kb_accent"
+            android:textColor="@color/kb_bg" />
+
+        <Button
+            android:id="@+id/btn_dismiss"
+            android:layout_width="56dp"
+            android:layout_height="28dp"
+            android:text="X"
+            android:textSize="12sp"
+            android:background="@color/kb_key"
+            android:textColor="@color/kb_muted" />
+    </LinearLayout>
+</LinearLayout>

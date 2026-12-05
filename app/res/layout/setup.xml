@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/kb_bg"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MathKey"
+        android:textColor="@color/kb_accent"
+        android:textSize="30sp"
+        android:layout_marginTop="40dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mathematics + English keyboard\nOffline speech to text\nOffline grammar check"
+        android:textColor="@color/kb_text"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="26dp" />
+
+    <Button
+        android:id="@+id/btn_enable_ime"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="1. ENABLE KEYBOARD"
+        android:textColor="@color/kb_bg"
+        android:background="@color/kb_accent"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btn_switch_english"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="2. CHOOSE INPUT METHOD"
+        android:textColor="@color/kb_bg"
+        android:background="@color/kb_green"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btn_system_settings"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="OPEN SYSTEM SETTINGS"
+        android:textColor="@color/kb_text"
+        android:background="@color/kb_key" />
+
+    <TextView
+        android:id="@+id/setup_help"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/kb_muted"
+        android:textSize="12sp"
+        android:layout_marginTop="28dp"
+        android:lineSpacingExtra="6dp" />
+</LinearLayout>
